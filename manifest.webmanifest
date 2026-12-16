@@ -1,0 +1,26 @@
+{
+  "name": "Tiếng Trung PLC & Công Xưởng — 丁工",
+  "short_name": "Tiếng Trung PLC",
+  "description": "Sách học Tiếng Trung thực chiến PLC, Tự động hóa & Công xưởng dây cáp (Lộ trình 3 năm của Kỹ sư Đinh Tuấn Dũng)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f5f0",
+  "theme_color": "#9e2a2b",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
